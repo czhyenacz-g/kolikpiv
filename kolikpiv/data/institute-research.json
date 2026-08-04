@@ -7,6 +7,7 @@
     "publishDate": "2026-08-04",
     "category": "pivni-veda",
     "categoryLabel": "Pivní věda",
+    "contentType": "demo",
     "teaser": "Pěna není jen ozdoba. Pomáhá zachytit aromatické látky a ovlivňuje, jak pivo při pití vnímáme.",
     "paragraphs": [
       "Pivní pěna vzniká především díky oxidu uhličitému, bílkovinám a dalším látkám obsaženým v pivu.",
@@ -18,6 +19,213 @@
     "sourceUrl": null,
     "status": "demo",
     "featured": true,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-001",
+    "number": 1,
+    "slug": "lepsi-pivo-v-zaludku-nez-voda-na-plicich",
+    "title": "Lepší pivo v žaludku",
+    "publishDate": null,
+    "category": "nevyvratitelne-zakony",
+    "categoryLabel": "Nevyvratitelné zákony",
+    "contentType": "satire",
+    "claim": "Lepší pivo v žaludku než voda na plicích.",
+    "methodology": [
+      "Výzkum měl porovnat dvě skupiny dobrovolníků.",
+      "První měla vypít jedno pivo.",
+      "Druhá měla dostat vodu na plíce.",
+      "Výzkum byl ukončen dříve, než začal.",
+      "Do druhé skupiny se nikdo nepřihlásil."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "published",
+    "featured": true,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-002",
+    "number": 2,
+    "slug": "jedno-pivo-neni-nikdy-jedno",
+    "title": "Jedno pivo není nikdy jedno",
+    "publishDate": null,
+    "category": "hospodska-psychologie",
+    "categoryLabel": "Hospodská psychologie",
+    "contentType": "satire",
+    "claim": "Věta „dám si jen jedno“ označuje společenský plán, nikoli přesný počet nápojů.",
+    "methodology": [
+      "Výzkumníci sledovali 42 dobrovolníků, kteří oznámili, že si dají pouze jedno pivo.",
+      "Jeden skutečně odešel po prvním.",
+      "Byl však řidič.",
+      "Výzkum proto potvrdil, že bez doplňujících okolností nelze pojem „jedno“ považovat za spolehlivou měrnou jednotku."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-003",
+    "number": 3,
+    "slug": "pivo-chutna-nejlepe-zdarma",
+    "title": "Pivo chutná nejlépe zdarma",
+    "publishDate": null,
+    "category": "pivni-ekonomie",
+    "categoryLabel": "Pivní ekonomie",
+    "contentType": "satire",
+    "claim": "Chuť piva se zlepšuje úměrně tomu, o kolik méně za něj člověk zaplatil.",
+    "methodology": [
+      "Dobrovolníci dostali stejné pivo za tři různé ceny.",
+      "Nejvyšší hodnocení získalo pivo označené jako „platí někdo jiný“.",
+      "Výzkumný tým proto doporučil další testování na firemních večírcích."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-004",
+    "number": 4,
+    "slug": "posledni-pivo-neexistuje",
+    "title": "Poslední pivo neexistuje",
+    "publishDate": null,
+    "category": "hospodska-psychologie",
+    "categoryLabel": "Hospodská psychologie",
+    "contentType": "satire",
+    "claim": "Poslední pivo lze spolehlivě poznat až zpětně.",
+    "methodology": [
+      "Dobrovolníci byli opakovaně dotazováni, zda právě dopili poslední pivo.",
+      "Ve 94 % případů následovalo ještě alespoň jedno.",
+      "Zbylých 6 % odešlo domů, protože zavírali hospodu."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-005",
+    "number": 5,
+    "slug": "hospoda-je-bliz-nez-doma",
+    "title": "Hospoda je blíž než doma",
+    "publishDate": null,
+    "category": "terenni-vyzkum",
+    "categoryLabel": "Terénní výzkum",
+    "contentType": "satire",
+    "claim": "Cesta z hospody je vždy delší než cesta do hospody.",
+    "methodology": [
+      "Dobrovolníci změřili čas obou cest.",
+      "Do hospody dorazili překvapivě rychle.",
+      "Zpáteční cesta obsahovala několik neplánovaných zastávek, filozofických debat a hledání klíčů.",
+      "Výzkum byl označen za opakovatelný."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-006",
+    "number": 6,
+    "slug": "kazde-pivo-ma-svuj-duvod",
+    "title": "Každé pivo má svůj důvod",
+    "publishDate": null,
+    "category": "hospodska-psychologie",
+    "categoryLabel": "Hospodská psychologie",
+    "contentType": "satire",
+    "claim": "Každé pivo má svůj důvod.",
+    "methodology": [
+      "Dobrovolníci byli požádáni, aby vysvětlili, proč si dávají právě další pivo.",
+      "Nejčastější odpovědi byly: na žízeň, na chuť, na oslavu, na smutek a protože už sedím.",
+      "Výzkumnému týmu se nepodařilo najít ani jedno pivo vypité úplně bezdůvodně."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-007",
+    "number": 7,
+    "slug": "prvni-pivo-objednava-nejhlasitejsi",
+    "title": "První pivo objednává nejhlasitější",
+    "publishDate": null,
+    "category": "terenni-vyzkum",
+    "categoryLabel": "Terénní výzkum",
+    "contentType": "satire",
+    "claim": "V každé skupině existuje člověk, který jako první pronese: „Tak co si dáme?“",
+    "methodology": [
+      "Výzkumníci navštívili několik hospod.",
+      "Ve všech případech se během dvou minut objevil dobrovolník, který objednal první rundu.",
+      "Ostatní následně souhlasili, jako by na to celou dobu čekali.",
+      "Výzkum doporučuje tohoto jedince označovat jako katalyzátor večera."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-008",
+    "number": 8,
+    "slug": "kolo-se-objednava-samo",
+    "title": "Kolo se objednává samo",
+    "publishDate": null,
+    "category": "nevyvratitelne-zakony",
+    "categoryLabel": "Nevyvratitelné zákony",
+    "contentType": "satire",
+    "claim": "Ve chvíli, kdy dopije poslední člověk u stolu, začíná další kolo.",
+    "methodology": [
+      "Dobrovolníci byli požádáni, aby si po dopití už nic neobjednávali.",
+      "Ve všech případech se do pěti sekund ozvalo: „Tak ještě jedno?“",
+      "Výzkumnému týmu se nepodařilo zjistit, kdo tuto větu vyslovil jako první."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-009",
+    "number": 9,
+    "slug": "penezenka-se-hleda-az-po-uctu",
+    "title": "Peněženka se hledá až po účtu",
+    "publishDate": null,
+    "category": "pivni-ekonomie",
+    "categoryLabel": "Pivní ekonomie",
+    "contentType": "satire",
+    "claim": "Peněženka se v hospodě ztrácí až ve chvíli, kdy přijde účet.",
+    "methodology": [
+      "Dobrovolníci měli během večera několikrát ukázat peněženku.",
+      "Všichni ji našli během několika sekund.",
+      "Po přinesení účtu však nastalo systematické prohledávání všech kapes, bund i batohů.",
+      "Výzkumný tým dosud nevysvětlil, proč se peněženka znovu objeví okamžitě po zaplacení."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
+    "relatedSlugs": []
+  },
+  {
+    "id": "research-010",
+    "number": 10,
+    "slug": "ucet-se-deli-nejsloziteji",
+    "title": "Účet se dělí nejsložitěji",
+    "publishDate": null,
+    "category": "pivni-ekonomie",
+    "categoryLabel": "Pivní ekonomie",
+    "contentType": "satire",
+    "claim": "Čím méně lidí pije stejně, tím složitější je rozdělení účtu.",
+    "methodology": [
+      "Výzkumný tým sledoval skupinu osmi přátel.",
+      "Jeden pil limonádu, dva víno, čtyři pivo a jeden tvrdil, že měl jen brambůrky.",
+      "Nakonec všichni souhlasili, že to „rozpočítají na hlavu“.",
+      "Výzkum tím byl úspěšně ukončen."
+    ],
+    "satireDisclaimer": "Výzkum obsahuje satiru.",
+    "status": "draft",
+    "featured": false,
     "relatedSlugs": []
   }
 ]

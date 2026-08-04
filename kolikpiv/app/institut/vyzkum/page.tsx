@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllInstituteResearch } from "../../../lib/institute-research";
+import { getVisibleInstituteResearch } from "../../../lib/institute-research";
 
 export const metadata: Metadata = {
   title: "Pivní výzkumy | Pivní institut",
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function InstitutVyzkumPage() {
-  const research = getAllInstituteResearch();
+  const research = getVisibleInstituteResearch();
 
   return (
     <div className="min-h-screen flex justify-center p-4">
@@ -29,20 +29,20 @@ export default function InstitutVyzkumPage() {
             <h1 className="font-mono text-lg font-bold text-stone-900">Pivní výzkumy</h1>
             <p className="font-mono text-[11px] text-stone-500 mt-2 leading-relaxed">
               Postupně zde bude vznikat Pivní kalendář — krátká výzkumná zpráva na každý den.
-              Zatím tu je první ukázkový záznam.
             </p>
           </div>
 
           <div className="divide-y divide-dotted divide-stone-300">
             {research.map((r) => (
               <Link
-                key={r.id}
+                key={r.slug}
                 href={`/institut/vyzkum/${r.slug}`}
                 className="block px-5 py-4 hover:bg-amber-50 transition-colors"
               >
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="font-mono text-[10px] text-stone-400 tabular-nums">
-                    č. {String(r.number).padStart(3, "0")} · {r.publishDate}
+                    č. {String(r.number).padStart(3, "0")}
+                    {r.publishDate ? ` · ${r.publishDate}` : ""}
                   </span>
                   <span className="font-mono text-[10px] uppercase tracking-wider text-amber-700">
                     {r.categoryLabel}
@@ -50,7 +50,7 @@ export default function InstitutVyzkumPage() {
                 </div>
                 <p className="font-mono text-sm font-bold text-stone-900 mt-1">{r.title}</p>
                 <p className="font-mono text-[11px] text-stone-500 mt-1 leading-relaxed">
-                  {r.teaser}
+                  {r.contentType === "satire" ? r.claim : r.teaser}
                 </p>
               </Link>
             ))}
