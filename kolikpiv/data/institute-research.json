@@ -1,7 +1,7 @@
 [
   {
     "id": "research-001",
-    "number": 1,
+    "number": 0,
     "slug": "proc-ma-pivo-penu",
     "title": "Proč má pivo pěnu?",
     "publishDate": "2026-08-04",
@@ -60,7 +60,7 @@
       "Výzkum proto potvrdil, že bez doplňujících okolností nelze pojem „jedno“ považovat za spolehlivou měrnou jednotku."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -80,7 +80,7 @@
       "Výzkumný tým proto doporučil další testování na firemních večírcích."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -100,7 +100,7 @@
       "Zbylých 6 % odešlo domů, protože zavírali hospodu."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -121,7 +121,7 @@
       "Výzkum byl označen za opakovatelný."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -141,7 +141,7 @@
       "Výzkumnému týmu se nepodařilo najít ani jedno pivo vypité úplně bezdůvodně."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -162,7 +162,7 @@
       "Výzkum doporučuje tohoto jedince označovat jako katalyzátor večera."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -182,7 +182,7 @@
       "Výzkumnému týmu se nepodařilo zjistit, kdo tuto větu vyslovil jako první."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -203,7 +203,7 @@
       "Výzkumný tým dosud nevysvětlil, proč se peněženka znovu objeví okamžitě po zaplacení."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   },
@@ -224,7 +224,7 @@
       "Výzkum tím byl úspěšně ukončen."
     ],
     "satireDisclaimer": "Výzkum obsahuje satiru.",
-    "status": "draft",
+    "status": "published",
     "featured": false,
     "relatedSlugs": []
   }
