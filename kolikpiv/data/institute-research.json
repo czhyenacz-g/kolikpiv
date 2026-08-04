@@ -1,0 +1,23 @@
+[
+  {
+    "id": "research-001",
+    "number": 1,
+    "slug": "proc-ma-pivo-penu",
+    "title": "Proč má pivo pěnu?",
+    "publishDate": "2026-08-04",
+    "category": "pivni-veda",
+    "categoryLabel": "Pivní věda",
+    "teaser": "Pěna není jen ozdoba. Pomáhá zachytit aromatické látky a ovlivňuje, jak pivo při pití vnímáme.",
+    "paragraphs": [
+      "Pivní pěna vzniká především díky oxidu uhličitému, bílkovinám a dalším látkám obsaženým v pivu.",
+      "Její vzhled a stabilitu ovlivňuje složení sladu, způsob čepování, čistota skla i konkrétní pivní styl.",
+      "Kvalitní pěna může zpomalovat únik některých aromatických látek, ale sama o sobě ještě neurčuje kvalitu celého piva."
+    ],
+    "factBox": "Mastnota nebo zbytky čisticího prostředku na sklenici mohou stabilitu pivní pěny výrazně zhoršit.",
+    "sourceLabel": "Ukázkový záznam – zdroj bude doplněn před ostrým zveřejněním",
+    "sourceUrl": null,
+    "status": "demo",
+    "featured": true,
+    "relatedSlugs": []
+  }
+]

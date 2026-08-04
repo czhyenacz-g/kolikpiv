@@ -237,6 +237,11 @@ const getDonationAmount = (beerPrice: number): number => {
   return Math.floor(beerPrice);
 };
 
+// Base64 jen proto, aby e-mail nešel přečíst přímo z HTML/JS zdroje
+// jednoduchým textovým scrapingem — dekóduje se až po kliknutí.
+const ENCODED_CONTACT_EMAIL = "aW5mb0Brb2xpa3Bpdi5jeg==";
+const decodeContactEmail = () => atob(ENCODED_CONTACT_EMAIL);
+
 interface BeerDeal {
   id: string;
   name: string;
@@ -271,6 +276,7 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
   const qrRef = useRef<HTMLDivElement>(null);
   const hasInitializedFromUrl = useRef(false);
   const [visitorCount, setVisitorCount] = useState<string | null>(null);
+  const [contactEmail, setContactEmail] = useState<string | null>(null);
 
   // Set random tagline after mount to avoid hydration mismatch
   useEffect(() => {
@@ -1271,6 +1277,24 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
             </p>
           )}
           <p className="font-mono text-[10px] text-stone-400 mt-1">Díky, že to šíříš 🍺</p>
+          <div className="mt-3 pt-3 border-t border-dotted border-stone-300">
+            {contactEmail ? (
+              <a
+                href={`mailto:${contactEmail}`}
+                className="font-mono text-[10px] text-stone-500 hover:text-amber-700 transition-colors"
+              >
+                {contactEmail}
+              </a>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setContactEmail(decodeContactEmail())}
+                className="font-mono text-[10px] text-stone-400 hover:text-stone-600 underline underline-offset-2 transition-colors"
+              >
+                Kontaktujte nás
+              </button>
+            )}
+          </div>
         </div>
 
         {/* Perforovaný spodní okraj */}
