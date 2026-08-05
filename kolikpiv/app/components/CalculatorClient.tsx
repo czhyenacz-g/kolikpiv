@@ -713,7 +713,7 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
             ))}
           </div>
           <p className="font-mono text-[9px] text-stone-300 mt-2 text-right">
-            <a href="/institut" className="hover:text-stone-400 transition-colors">
+            <a href="/institut/vyzkum" className="hover:text-stone-400 transition-colors">
               Metodika výpočtu: Pivní institut ekonomických studií
             </a>
           </p>
@@ -1254,6 +1254,25 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
             výpočet promile, ale o zábavný způsob, jak si představit hodnotu peněz. Například
             zjistíš, kolik piv stojí telefon, dovolená nebo běžné nákupy.
           </p>
+        </div>
+
+        {/* Pivní institut — drobná poznámka na konci účtenky, ne samostatná karta */}
+        <div className="px-5 py-4 border-b border-dashed border-stone-300 text-center">
+          <p className="font-mono text-[10px] uppercase tracking-widest text-stone-400">
+            Pivní institut ekonomických studií
+          </p>
+          <p className="font-mono text-[10px] text-stone-500 mt-1.5 leading-relaxed italic">
+            Zkoumáme svět pomocí jediné skutečně univerzální jednotky hodnoty: piva.
+          </p>
+          <p className="font-mono text-[10px] text-stone-400 mt-1.5 leading-relaxed">
+            Krátké výzkumné zprávy obsahují satiru, hospodskou psychologii a občas i skutečně ověřené zajímavosti.
+          </p>
+          <a
+            href="/institut/vyzkum"
+            className="inline-block font-mono text-[10px] font-bold uppercase tracking-wider text-amber-800 hover:text-amber-600 transition-colors mt-2"
+          >
+            Otevřít pivní výzkumy →
+          </a>
         </div>
 
         {/* Disclaimer + footer */}
