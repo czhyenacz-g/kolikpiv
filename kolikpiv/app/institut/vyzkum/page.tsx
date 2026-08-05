@@ -2,11 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getVisibleInstituteResearch } from "../../../lib/institute-research";
 
+const TITLE = "Pivní výzkumy | Pivní institut";
+const DESCRIPTION =
+  "Krátké pivní zajímavosti, výzkumné zprávy a budoucí Pivní kalendář projektu Kolikpiv.cz.";
+
 export const metadata: Metadata = {
-  title: "Pivní výzkumy | Pivní institut",
-  description:
-    "Krátké pivní zajímavosti, výzkumné zprávy a budoucí Pivní kalendář projektu Kolikpiv.cz.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/institut/vyzkum" },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: "/institut/vyzkum",
+    siteName: "Kolik piv to je?",
+    locale: "cs_CZ",
+    type: "website",
+  },
 };
 
 export default function InstitutVyzkumPage() {

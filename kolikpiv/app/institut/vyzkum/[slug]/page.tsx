@@ -19,13 +19,33 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const research = getInstituteResearchBySlug(slug);
-  if (!research) return {};
+  if (!research || research.status === "draft") return {};
+
+  const title = `${research.title} | Pivní institut`;
+  const description = research.contentType === "satire" ? research.claim : research.teaser;
+  const url = `/institut/vyzkum/${research.slug}`;
 
   return {
-    title: `${research.title} | Pivní institut`,
-    description: research.contentType === "satire" ? research.claim : research.teaser,
-    alternates: { canonical: `/institut/vyzkum/${research.slug}` },
+    title,
+    description,
+    alternates: { canonical: url },
+    robots: { index: true, follow: true },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: "Kolik piv to je?",
+      locale: "cs_CZ",
+      type: "article",
+    },
   };
+}
+
+/** Jen slugy, které skutečně existují a jsou veřejně publikované — nikdy draft/neexistující. */
+function getPublicRelatedResearch(relatedSlugs: string[]) {
+  return relatedSlugs
+    .map((slug) => getInstituteResearchBySlug(slug))
+    .filter((r): r is NonNullable<typeof r> => r !== null && r.status !== "draft");
 }
 
 export default async function InstitutVyzkumDetailPage({ params }: Props) {
@@ -34,6 +54,8 @@ export default async function InstitutVyzkumDetailPage({ params }: Props) {
   // Draft nesmí být veřejně dostupný, ani kdyby se sem někdy dostal jinak
   // než přes generateStaticParams výše.
   if (!research || research.status === "draft") notFound();
+
+  const relatedResearch = getPublicRelatedResearch(research.relatedSlugs);
 
   return (
     <div className="min-h-screen flex justify-center p-4">
@@ -130,6 +152,25 @@ export default async function InstitutVyzkumDetailPage({ params }: Props) {
                   Toto je ukázkový (demo) záznam — {research.sourceLabel.toLowerCase()}.
                 </p>
               )}
+            </div>
+          )}
+
+          {relatedResearch.length > 0 && (
+            <div className="px-5 py-4 border-t border-dotted border-stone-300">
+              <p className="font-mono text-[10px] uppercase tracking-widest text-stone-400 mb-2">
+                Související výzkumy
+              </p>
+              <div className="space-y-1">
+                {relatedResearch.map((r) => (
+                  <Link
+                    key={r.slug}
+                    href={`/institut/vyzkum/${r.slug}`}
+                    className="block font-mono text-[11px] text-stone-600 hover:text-amber-700 transition-colors"
+                  >
+                    č. {String(r.number).padStart(3, "0")} · {r.title}
+                  </Link>
+                ))}
+              </div>
             </div>
           )}
 
