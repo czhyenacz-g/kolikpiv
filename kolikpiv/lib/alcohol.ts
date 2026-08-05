@@ -138,6 +138,20 @@ export function calcTimeToPromile(
   return Math.max(0, (currentPromile - targetPromile) / ratePerHour);
 }
 
+// Orientační příspěvek jednoho nápoje k aktuálnímu promile, se zohledněním
+// odbourávání od okamžiku vypití (consumedAt). Nikdy neklesne pod 0.
+export function calcDrinkPromileContribution(
+  volumeMl: number,
+  abv: number,
+  weightKg: number,
+  gender: Gender,
+  elapsedHours: number
+): number {
+  const alcoholG = calcAlcoholG(volumeMl, abv);
+  const initialContribution = calcBAC(alcoholG, weightKg, gender);
+  return Math.max(0, initialContribution - elapsedHours * ELIMINATION_RATE_PER_HOUR);
+}
+
 export function clampPromileForThermometer(
   promile: number,
   maxPromile = 4

@@ -1,6 +1,8 @@
 import { Suspense } from "react";
 import { Metadata } from "next";
 import CalculatorClient from "./components/CalculatorClient";
+import BeerTracker from "./components/BeerTracker";
+import PivniInstitutBlock from "./components/PivniInstitutBlock";
 import beerDeals from "../data/beer-deals.json";
 
 type Props = {
@@ -47,16 +49,22 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 
 export default function Home() {
   return (
-    <Suspense
-      fallback={
-        <div className="min-h-screen flex items-center justify-center p-4">
-          <div className="w-full max-w-sm bg-[#fdf8f0] shadow-2xl p-8 text-center">
-            <p className="font-mono text-sm text-stone-500">Načítám kalkulačku…</p>
+    <div className="flex flex-col items-center px-4 pt-8">
+      <BeerTracker />
+
+      <Suspense
+        fallback={
+          <div className="min-h-screen flex items-center justify-center p-4">
+            <div className="w-full max-w-sm bg-[#fdf8f0] shadow-2xl p-8 text-center">
+              <p className="font-mono text-sm text-stone-500">Načítám kalkulačku…</p>
+            </div>
           </div>
-        </div>
-      }
-    >
-      <CalculatorClient beerDeals={beerDeals} />
-    </Suspense>
+        }
+      >
+        <CalculatorClient beerDeals={beerDeals} />
+      </Suspense>
+
+      <PivniInstitutBlock />
+    </div>
   );
 }

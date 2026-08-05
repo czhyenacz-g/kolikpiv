@@ -237,11 +237,6 @@ const getDonationAmount = (beerPrice: number): number => {
   return Math.floor(beerPrice);
 };
 
-// Base64 jen proto, aby e-mail nešel přečíst přímo z HTML/JS zdroje
-// jednoduchým textovým scrapingem — dekóduje se až po kliknutí.
-const ENCODED_CONTACT_EMAIL = "aW5mb0Brb2xpa3Bpdi5jeg==";
-const decodeContactEmail = () => atob(ENCODED_CONTACT_EMAIL);
-
 interface BeerDeal {
   id: string;
   name: string;
@@ -276,7 +271,6 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
   const qrRef = useRef<HTMLDivElement>(null);
   const hasInitializedFromUrl = useRef(false);
   const [visitorCount, setVisitorCount] = useState<string | null>(null);
-  const [contactEmail, setContactEmail] = useState<string | null>(null);
 
   // Set random tagline after mount to avoid hydration mismatch
   useEffect(() => {
@@ -643,39 +637,12 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
 
         {/* HEADER — hospodská hlavička */}
         <div className="text-center pt-7 pb-5 px-6 border-b-2 border-dashed border-stone-400">
-          <div className="flex justify-center mb-2">
-            <svg width="32" height="36" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <ellipse cx="14" cy="18" rx="7" ry="7" fill="#78350f" opacity="0.7"/>
-              <ellipse cx="26" cy="13" rx="9" ry="9" fill="#78350f" opacity="0.8"/>
-              <ellipse cx="40" cy="13" rx="9" ry="9" fill="#78350f" opacity="0.8"/>
-              <ellipse cx="52" cy="18" rx="7" ry="7" fill="#78350f" opacity="0.7"/>
-              <rect x="8" y="18" width="48" height="6" fill="#78350f" opacity="0.8"/>
-              <rect x="8" y="22" width="48" height="44" rx="4" fill="#92400e"/>
-              <rect x="14" y="28" width="8" height="32" rx="3" fill="#b45309" opacity="0.4"/>
-              <path d="M56 32 Q72 32 72 46 Q72 60 56 60" stroke="#78350f" strokeWidth="6" fill="none" strokeLinecap="round"/>
-            </svg>
-          </div>
-          <h1 className="font-black text-2xl tracking-widest uppercase text-stone-900">
-            Kolik piv?
-          </h1>
-          <p className="font-mono text-[10px] tracking-widest text-stone-500 mt-0.5">
-            kolikpiv.cz
-          </p>
           <p className="font-mono text-[10px] text-stone-400 mt-0.5">
             Vystaveno: dnes
           </p>
           <p className="font-mono text-xs text-stone-500 mt-3 italic leading-relaxed px-2">
             {heroTagline}
           </p>
-          <div className="mt-2 flex flex-col items-center gap-1">
-            <a
-              href="/alkulacka"
-              className="inline-flex items-center gap-1 px-2.5 py-0.5 border border-indigo-600 text-indigo-700 font-mono text-[10px] font-bold tracking-wider transform rotate-1 hover:rotate-0 hover:bg-indigo-50 transition-all"
-            >
-              🍺 alkulačka
-            </a>
-            <span className="font-mono text-[10px] text-stone-400 italic">Kolik z toho bude promile?</span>
-          </div>
         </div>
 
         {/* PRESET ITEMS — jako řádky na jídelním lístku */}
@@ -1256,25 +1223,6 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
           </p>
         </div>
 
-        {/* Pivní institut — drobná poznámka na konci účtenky, ne samostatná karta */}
-        <div className="px-5 py-4 border-b border-dashed border-stone-300 text-center">
-          <p className="font-mono text-[10px] uppercase tracking-widest text-stone-400">
-            Pivní institut ekonomických studií
-          </p>
-          <p className="font-mono text-[10px] text-stone-500 mt-1.5 leading-relaxed italic">
-            Zkoumáme svět pomocí jediné skutečně univerzální jednotky hodnoty: piva.
-          </p>
-          <p className="font-mono text-[10px] text-stone-400 mt-1.5 leading-relaxed">
-            Krátké výzkumné zprávy obsahují satiru, hospodskou psychologii a občas i skutečně ověřené zajímavosti.
-          </p>
-          <a
-            href="/institut/vyzkum"
-            className="inline-block font-mono text-[10px] font-bold uppercase tracking-wider text-amber-800 hover:text-amber-600 transition-colors mt-2"
-          >
-            Otevřít pivní výzkumy →
-          </a>
-        </div>
-
         {/* Disclaimer + footer */}
         <div className="px-5 py-4 text-center">
           <p className="font-mono text-[10px] text-stone-400">Experiment 🍺</p>
@@ -1296,24 +1244,6 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
             </p>
           )}
           <p className="font-mono text-[10px] text-stone-400 mt-1">Díky, že to šíříš 🍺</p>
-          <div className="mt-3 pt-3 border-t border-dotted border-stone-300">
-            {contactEmail ? (
-              <a
-                href={`mailto:${contactEmail}`}
-                className="font-mono text-[10px] text-stone-500 hover:text-amber-700 transition-colors"
-              >
-                {contactEmail}
-              </a>
-            ) : (
-              <button
-                type="button"
-                onClick={() => setContactEmail(decodeContactEmail())}
-                className="font-mono text-[10px] text-stone-400 hover:text-stone-600 underline underline-offset-2 transition-colors"
-              >
-                Kontaktujte nás
-              </button>
-            )}
-          </div>
         </div>
 
         {/* Perforovaný spodní okraj */}
