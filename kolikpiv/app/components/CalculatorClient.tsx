@@ -1244,6 +1244,9 @@ export default function CalculatorClient({ beerDeals }: { beerDeals: BeerDeal[] 
             </p>
           )}
           <p className="font-mono text-[10px] text-stone-400 mt-1">Díky, že to šíříš 🍺</p>
+          <p className="font-mono text-[10px] text-stone-500 mt-2">
+            <a href="/mcp" className="underline hover:text-stone-700">Pro AI (MCP)</a>
+          </p>
         </div>
 
         {/* Perforovaný spodní okraj */}

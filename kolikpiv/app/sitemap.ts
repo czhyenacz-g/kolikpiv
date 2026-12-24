@@ -56,6 +56,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.7,
     },
+    {
+      url: 'https://kolikpiv.cz/mcp',
+      changeFrequency: 'monthly',
+      priority: 0.4,
+    },
     ...seoPages,
     ...institutePages,
   ]

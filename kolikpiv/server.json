@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.darbujan/kolikpiv",
+  "title": "KolikPiv.cz",
+  "description": "Playful Czech calculator that converts any price into beers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kolikpiv.cz/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kolikpiv.cz/api/mcp"
+    }
+  ]
+}
